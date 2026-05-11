@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { createRoot } from 'react-dom/client';
 import { Flame, Star, Trophy, ArrowLeft, Check, X, ChevronRight, BookOpen } from 'lucide-react';
 
 // --- [ 데이터 정의 ] ---
@@ -602,4 +603,14 @@ export default function App() {
   }
 
   return null;
+}
+
+const rootElement = document.getElementById('root');
+
+if (rootElement) {
+  createRoot(rootElement).render(
+    <React.StrictMode>
+      <App />
+    </React.StrictMode>
+  );
 }
